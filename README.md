@@ -33,7 +33,7 @@ This repository contains the following sub-projects and templates:
 - **airavata-custos-portal**  
   Web-based UI for managing Custos identity, group, and resource permissions.
 
-## Purpose
+## Purpose 
 
 The goal of this consolidation is to:
 
